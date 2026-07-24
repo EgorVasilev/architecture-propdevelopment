@@ -1,0 +1,731 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="ABO7MVw1RH4fLBdzq27b">
+    <mxGraphModel dx="1656" dy="955" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="E_IOc3iuc4XE5dUWWTuQ-7" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="E_IOc3iuc4XE5dUWWTuQ-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E_IOc3iuc4XE5dUWWTuQ-8" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="E_IOc3iuc4XE5dUWWTuQ-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E_IOc3iuc4XE5dUWWTuQ-9" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="E_IOc3iuc4XE5dUWWTuQ-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E_IOc3iuc4XE5dUWWTuQ-10" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="E_IOc3iuc4XE5dUWWTuQ-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E_IOc3iuc4XE5dUWWTuQ-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 18px; text-align: start; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt;Безопасность данных&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="230" x="50" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="ku2mS7BPBLd6PAkHcoej-1" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="E_IOc3iuc4XE5dUWWTuQ-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-14" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="ku2mS7BPBLd6PAkHcoej-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-15" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="ku2mS7BPBLd6PAkHcoej-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E_IOc3iuc4XE5dUWWTuQ-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Публичные&lt;div&gt;данные&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="375" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-71" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="E_IOc3iuc4XE5dUWWTuQ-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E_IOc3iuc4XE5dUWWTuQ-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;" value="Внутренние&lt;div&gt;данные&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="375" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-96" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ku2mS7BPBLd6PAkHcoej-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-97" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="ku2mS7BPBLd6PAkHcoej-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-104" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="SQm4mlsNPc_tlSfvKlTX-99">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-105" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="SQm4mlsNPc_tlSfvKlTX-103">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-36" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="SQm4mlsNPc_tlSfvKlTX-102">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-54" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="6lN4OGOImYQHSzyJSIIM-53">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E_IOc3iuc4XE5dUWWTuQ-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#36393d;" value="Конфиденциальные&lt;div&gt;данные&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="375" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-106" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-98">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-107" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="SQm4mlsNPc_tlSfvKlTX-101">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E_IOc3iuc4XE5dUWWTuQ-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#36393d;" value="Секретные&lt;div&gt;данные&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="375.62" y="2970" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-49" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-69" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="SQm4mlsNPc_tlSfvKlTX-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E_IOc3iuc4XE5dUWWTuQ-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Объекты недвижимости" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-76" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="SQm4mlsNPc_tlSfvKlTX-72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-78" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="SQm4mlsNPc_tlSfvKlTX-73">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-79" edge="1" parent="1" source="E_IOc3iuc4XE5dUWWTuQ-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="SQm4mlsNPc_tlSfvKlTX-74">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="E_IOc3iuc4XE5dUWWTuQ-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;" value="Забронированные ОН" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-3" edge="1" parent="1" source="ku2mS7BPBLd6PAkHcoej-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="AvGRtf84ktbhCm4Nn6pr-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-9" edge="1" parent="1" source="ku2mS7BPBLd6PAkHcoej-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="AvGRtf84ktbhCm4Nn6pr-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-11" edge="1" parent="1" source="ku2mS7BPBLd6PAkHcoej-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="AvGRtf84ktbhCm4Nn6pr-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ku2mS7BPBLd6PAkHcoej-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#36393d;" value="Клиенты" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-23" edge="1" parent="1" source="ku2mS7BPBLd6PAkHcoej-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="AvGRtf84ktbhCm4Nn6pr-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-24" edge="1" parent="1" source="ku2mS7BPBLd6PAkHcoej-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="AvGRtf84ktbhCm4Nn6pr-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-25" edge="1" parent="1" source="ku2mS7BPBLd6PAkHcoej-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="AvGRtf84ktbhCm4Nn6pr-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ku2mS7BPBLd6PAkHcoej-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#36393d;" value="Собственники" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="1470" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-54" edge="1" parent="1" source="ku2mS7BPBLd6PAkHcoej-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-53">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-70" edge="1" parent="1" source="ku2mS7BPBLd6PAkHcoej-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="SQm4mlsNPc_tlSfvKlTX-61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ku2mS7BPBLd6PAkHcoej-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="Каталог сервисов ЖКХ" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-19" edge="1" parent="1" source="ku2mS7BPBLd6PAkHcoej-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-41" edge="1" parent="1" source="ku2mS7BPBLd6PAkHcoej-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="SQm4mlsNPc_tlSfvKlTX-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-45" edge="1" parent="1" source="ku2mS7BPBLd6PAkHcoej-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="SQm4mlsNPc_tlSfvKlTX-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ku2mS7BPBLd6PAkHcoej-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="&lt;span style=&quot;text-align: left;&quot;&gt;Проектная документация ОН&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="ku2mS7BPBLd6PAkHcoej-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=16;" value="Аббревиатуры:&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;ОН - Объект Недвижимости&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="300" x="50" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-39" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Потеря" vertex="1">
+          <mxGeometry height="60" width="120" x="830" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-46" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="SQm4mlsNPc_tlSfvKlTX-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Искажение" vertex="1">
+          <mxGeometry height="60" width="120" x="830" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-47" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="SQm4mlsNPc_tlSfvKlTX-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Некачественные&lt;div&gt;данные&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="830" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-52" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FFFF99;perimeterSpacing=1;glass=0;shadow=0;strokeWidth=2;" value="Незначительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-40" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF8000;strokeWidth=2;" value="Значительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;" value="Срыв плана по сроительству, вводу в эксплуатацию и продажам&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="240" x="1225" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-50" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Искажение" vertex="1">
+          <mxGeometry height="60" width="120" x="830" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;" value="Введение клиента&lt;div&gt;в заблуждение&lt;/div&gt;&lt;div&gt;(репутационные риски)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="1225" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-66" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Искажение" vertex="1">
+          <mxGeometry height="60" width="120" x="830" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-67" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="SQm4mlsNPc_tlSfvKlTX-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Некачественные&lt;div&gt;данные&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="830" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-68" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-61" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="SQm4mlsNPc_tlSfvKlTX-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-61" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Некачественные&lt;div&gt;данные&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="830" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-62" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-65">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-63" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FFFF99;perimeterSpacing=1;glass=0;shadow=0;strokeWidth=2;" value="Незначительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-65" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;" value="Введение клиента&lt;div&gt;в заблуждение&lt;/div&gt;&lt;div&gt;(репутационные риски)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="1225" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-90" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-72" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-88">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-72" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Потеря" vertex="1">
+          <mxGeometry height="60" width="120" x="830" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-91" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-89">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-73" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Искажение" vertex="1">
+          <mxGeometry height="60" width="120" x="830" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-85" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-83">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-74" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Некачественные&lt;div&gt;данные&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="840" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-87" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-86">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-83" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FFFF99;perimeterSpacing=1;glass=0;shadow=0;strokeWidth=2;" value="Незначительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1030" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-86" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;" value="Снижение эффективности обработки заявок, операционные издержки&lt;br&gt;&lt;div&gt;(финансовые риски)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="275" x="1225" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-93" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-92">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-88" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF8000;strokeWidth=2;" value="Значительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-95" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="SQm4mlsNPc_tlSfvKlTX-94">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-89" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF8000;strokeWidth=2;" value="Значительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-92" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;" value="Нарушение планов по продажам, потеря лояльности клиентов&lt;br&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="275" x="1225" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-94" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;" value="Существенные операционные затраты на восстановление деталей заявок, потребуется повторный сбор данных у клиентов&lt;br&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="277.5" x="1225" y="945" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-6" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-98" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="T61vz2hIyWaEW0m2bI4u-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-7" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-98" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="T61vz2hIyWaEW0m2bI4u-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-98" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#36393d;" value="Данные аутентификации" vertex="1">
+          <mxGeometry height="60" width="120" x="590.62" y="2970" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-16" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-99" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="T61vz2hIyWaEW0m2bI4u-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-17" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-99" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-18" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-99" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="T61vz2hIyWaEW0m2bI4u-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-99" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#36393d;" value="Услуги ЖКУ&lt;div&gt;по собственникам&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-18" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-101" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="6lN4OGOImYQHSzyJSIIM-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-19" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-101" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="6lN4OGOImYQHSzyJSIIM-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-23" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-101" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="6lN4OGOImYQHSzyJSIIM-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-26" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-101" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="6lN4OGOImYQHSzyJSIIM-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-101" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#36393d;" value="Финансовая&lt;div&gt;отчётность&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="590.62" y="3120" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-32" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-38">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="2320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-33" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="6lN4OGOImYQHSzyJSIIM-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-34" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="6lN4OGOImYQHSzyJSIIM-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-35" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="6lN4OGOImYQHSzyJSIIM-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-102" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#36393d;" value="&lt;div&gt;Онлайн-сделки&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="2290" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-25" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-26" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="T61vz2hIyWaEW0m2bI4u-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-27" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="T61vz2hIyWaEW0m2bI4u-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-36" edge="1" parent="1" source="SQm4mlsNPc_tlSfvKlTX-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="T61vz2hIyWaEW0m2bI4u-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQm4mlsNPc_tlSfvKlTX-103" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#36393d;" value="Данные системы&lt;div&gt;Умный Дом&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="591.25" y="2000" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-4" edge="1" parent="1" source="AvGRtf84ktbhCm4Nn6pr-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="AvGRtf84ktbhCm4Nn6pr-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Утечка" vertex="1">
+          <mxGeometry height="60" width="120" x="840" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-7" edge="1" parent="1" source="AvGRtf84ktbhCm4Nn6pr-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="AvGRtf84ktbhCm4Nn6pr-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF8000;strokeWidth=2;" value="Значительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;" value="Нарушение закона&amp;nbsp;&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-family: &amp;quot;PT Sans&amp;quot;, sans-serif; font-size: inherit; font-weight: inherit; text-align: start;&quot;&gt;152-ФЗ &quot;О персональных данных&quot;&lt;/span&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1225" y="1170" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-15" edge="1" parent="1" source="AvGRtf84ktbhCm4Nn6pr-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="AvGRtf84ktbhCm4Nn6pr-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Потеря" vertex="1">
+          <mxGeometry height="60" width="120" x="840" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-18" edge="1" parent="1" source="AvGRtf84ktbhCm4Nn6pr-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="AvGRtf84ktbhCm4Nn6pr-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Некачественные&lt;div&gt;данные&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="840" y="1310" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-14" edge="1" parent="1" source="AvGRtf84ktbhCm4Nn6pr-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="AvGRtf84ktbhCm4Nn6pr-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF8000;strokeWidth=2;" value="Значительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;" value="&lt;div&gt;Срыв возможных маркетинговых компаний&lt;/div&gt;&lt;div&gt;(финансовые риски)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="313.75" x="1226.25" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;" value="Снижение эффективности обработки заявок, операционные издержки&lt;br&gt;&lt;div&gt;(финансовые риски)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1225" y="1310" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-19" edge="1" parent="1" source="AvGRtf84ktbhCm4Nn6pr-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="AvGRtf84ktbhCm4Nn6pr-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FFFF99;perimeterSpacing=1;glass=0;shadow=0;strokeWidth=2;" value="Незначительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="1310" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-27" edge="1" parent="1" source="AvGRtf84ktbhCm4Nn6pr-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="AvGRtf84ktbhCm4Nn6pr-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Утечка" vertex="1">
+          <mxGeometry height="60" width="120" x="840" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-32" edge="1" parent="1" source="AvGRtf84ktbhCm4Nn6pr-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="AvGRtf84ktbhCm4Nn6pr-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Потеря" vertex="1">
+          <mxGeometry height="60" width="120" x="840" y="1470" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-36" edge="1" parent="1" source="AvGRtf84ktbhCm4Nn6pr-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="AvGRtf84ktbhCm4Nn6pr-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Искажение" vertex="1">
+          <mxGeometry height="60" width="120" x="840" y="1540" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-29" edge="1" parent="1" source="AvGRtf84ktbhCm4Nn6pr-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="AvGRtf84ktbhCm4Nn6pr-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF0000;strokeWidth=2;" value="&lt;div style=&quot;text-align: start;&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="Нарушение закона&amp;nbsp;&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-family: &amp;quot;PT Sans&amp;quot;, sans-serif; font-size: inherit; font-weight: inherit;&quot;&gt;152-ФЗ &quot;О персональных данных&quot;,&lt;/span&gt;&lt;div&gt;&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;PT Sans, sans-serif&quot;&gt;значительный объем &quot;чувствительных&quot; данных&lt;/font&gt;&lt;/div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1225" y="1400" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-34" edge="1" parent="1" source="AvGRtf84ktbhCm4Nn6pr-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="AvGRtf84ktbhCm4Nn6pr-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF8000;strokeWidth=2;" value="Значительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="1470" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="Значительные затраты на восстановление, негативный эффект существенно возрастает в расчетный период услуг ЖКУ&lt;br&gt;&lt;div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1225" y="1470" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-38" edge="1" parent="1" source="AvGRtf84ktbhCm4Nn6pr-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="AvGRtf84ktbhCm4Nn6pr-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF0000;strokeWidth=2;" value="&lt;div style=&quot;text-align: start;&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="1540" as="geometry" />
+        </mxCell>
+        <mxCell id="AvGRtf84ktbhCm4Nn6pr-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="&lt;div&gt;&lt;div&gt;Сбой в работе сервисов ЖКУ, колоссальный репутационный кризис&lt;/div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1225" y="1540" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-1" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="1021.25" y="1650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Утечка" vertex="1">
+          <mxGeometry height="60" width="120" x="841.25" y="1620" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-3" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Потеря" vertex="1">
+          <mxGeometry height="60" width="120" x="840" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-5" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-20">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="1820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Искажение" vertex="1">
+          <mxGeometry height="60" width="120" x="840" y="1790" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-7" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1141.25" y="1650" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="Повышается риск мошеннических действий в отношении собственников&lt;br&gt;&lt;div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1226.25" y="1620" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-10" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="T61vz2hIyWaEW0m2bI4u-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF8000;strokeWidth=2;" value="Значительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="Значительные затраты на восстановление, негативный эффект существенно возрастает в расчетный период услуг ЖКУ&lt;br&gt;&lt;div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="315" x="1223.75" y="1695" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="&lt;div&gt;&lt;div&gt;Огромные операционные издержки на восстановление последствий: ложно начисленные платежи, неверно выставленные счета и т.д.&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: &amp;quot;Google Sans&amp;quot;, Arial, sans-serif; text-align: start;&quot;&gt;&lt;font style=&quot;color: rgb(0, 0, 0);&quot;&gt;Штрафы согласно ч. 6 ст. 157 ЖК РФ&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="325" x="1225" y="1780" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF8000;strokeWidth=2;" value="Значительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1021.25" y="1620" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-21" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF8000;strokeWidth=2;" value="Значительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="1790" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-29" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Утечка" vertex="1">
+          <mxGeometry height="60" width="120" x="841.25" y="1910" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-43" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Потеря" vertex="1">
+          <mxGeometry height="60" width="120" x="841.25" y="2000" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-41" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Искажение" vertex="1">
+          <mxGeometry height="60" width="120" x="841.25" y="2090" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-31" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-30">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1226.25" y="1970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF0000;strokeWidth=2;" value="&lt;div style=&quot;text-align: start;&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="1910" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Раскрытие устройств безопасности, что снижает безопасность жилцов;&lt;/span&gt;&lt;/div&gt;Может привести к передаче контроля злоумышленникам;&lt;div&gt;&lt;div&gt;Нарушение закона &lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-size: inherit; font-weight: inherit; background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); font-family: &amp;quot;PT Sans&amp;quot;, sans-serif;&quot;&gt;152-ФЗ &quot;О персональных данных&quot;&lt;/span&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="313.75" x="1223.75" y="1892.5" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-37" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Некачественные&lt;div&gt;данные&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="841.25" y="2180" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-35" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF0000;strokeWidth=2;" value="&lt;div style=&quot;text-align: start;&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="2180" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="Некорректная работа устройств, выход из строя, в худшем сценарии - нанесение финансового или ущебра здоровью пользователя&lt;br&gt;&lt;div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="315" x="1225" y="2175" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-38" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF0000;strokeWidth=2;" value="&lt;div style=&quot;text-align: start;&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="2090" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="Некорректная работа устройств, выход из строя, в худшем сценарии - нанесение финансового или ущебра здоровью пользователя&lt;br&gt;&lt;div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="315" x="1225" y="2085" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-42" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF8000;strokeWidth=2;" value="Значительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="2000" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="Внушительные финансовые потери на компенсацию работоспособности системы и существенная утрата доверия клиентов&lt;br&gt;&lt;div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="315" x="1225.63" y="1995" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-45" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="T61vz2hIyWaEW0m2bI4u-49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Утечка" vertex="1">
+          <mxGeometry height="60" width="120" x="831.87" y="2900" as="geometry" />
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-47" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1010.62" y="3000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Потеря" vertex="1">
+          <mxGeometry height="60" width="120" x="831.87" y="2970" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-5" edge="1" parent="1" source="T61vz2hIyWaEW0m2bI4u-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1225.62" y="2930" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T61vz2hIyWaEW0m2bI4u-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF0000;strokeWidth=2;" value="&lt;div style=&quot;text-align: start;&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1010.62" y="2900" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-3" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1226.87" y="3000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FFFF99;perimeterSpacing=1;glass=0;shadow=0;strokeWidth=2;" value="Незначительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1010.62" y="2970" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="Потребуется повторная аутентификация&lt;br&gt;&lt;div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1226.25" y="2970" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="&lt;div&gt;&lt;div&gt;Полная дискредитация системы в результате компрометации&lt;/div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1226.25" y="2900" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-8" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Утечка" vertex="1">
+          <mxGeometry height="60" width="120" x="830.62" y="3085" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-10" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-20">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1008.37" y="3185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Потеря" vertex="1">
+          <mxGeometry height="60" width="120" x="830.62" y="3155" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-12" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1224.37" y="3115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF0000;strokeWidth=2;" value="&lt;div style=&quot;text-align: start;&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1009.37" y="3085" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-14" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1130.3699999999994" y="3185" as="sourcePoint" />
+            <mxPoint x="1225.62" y="3185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="&lt;div&gt;&lt;div&gt;Проблемы с ФНС и планированием&lt;/div&gt;&lt;div&gt;(финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1225" y="3155" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="&lt;div&gt;ст. 183 УК РФ &quot;Коммерческая тайна&quot;;&lt;/div&gt;&lt;div&gt;Подрыв доверия;&lt;/div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1225" y="3085" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF0000;strokeWidth=2;" value="&lt;div style=&quot;text-align: start;&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1009.37" y="3155" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-24" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="6lN4OGOImYQHSzyJSIIM-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Искажение" vertex="1">
+          <mxGeometry height="60" width="120" x="831.87" y="3230" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-27" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="6lN4OGOImYQHSzyJSIIM-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Некачественные&lt;div&gt;данные&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="830.62" y="3310" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-44" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Потеря" vertex="1">
+          <mxGeometry height="60" width="120" x="839.38" y="2370" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-50" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-51">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1020" y="2475" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Искажение" vertex="1">
+          <mxGeometry height="60" width="120" x="840.63" y="2445" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-52" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="6lN4OGOImYQHSzyJSIIM-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Некачественные&lt;div&gt;данные&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="839.38" y="2525" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-37" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Утечка" vertex="1">
+          <mxGeometry height="60" width="120" x="841.25" y="2290" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-39" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF0000;strokeWidth=2;" value="&lt;div style=&quot;text-align: start;&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1021.25" y="2290" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="Нарушение закона&amp;nbsp;&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-family: &amp;quot;PT Sans&amp;quot;, sans-serif; font-size: inherit; font-weight: inherit;&quot;&gt;152-ФЗ &quot;О персональных данных&quot;,&lt;/span&gt;&lt;div&gt;&lt;div style=&quot;&quot;&gt;&lt;font face=&quot;PT Sans, sans-serif&quot;&gt;значительный объем &quot;чувствительных&quot; данных&lt;/font&gt;&lt;/div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1226.25" y="2290" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-46" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF8000;strokeWidth=2;" value="Значительный" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="2370" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="Временные и операционные затраты на восстановление через государственные службы&lt;br&gt;&lt;div&gt;&lt;div&gt;(финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1226.25" y="2370" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-47" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-49">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1140" y="2475" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="&lt;div&gt;&lt;div&gt;ст. 327 УК РФ;&lt;/div&gt;&lt;div&gt;Нарушения в финансовойотчётности&lt;/div&gt;&lt;div&gt;(репутационные и финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1226.25" y="2445" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF0000;strokeWidth=2;" value="&lt;div style=&quot;text-align: start;&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="2445" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-60" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-66" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="6lN4OGOImYQHSzyJSIIM-61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-69" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="6lN4OGOImYQHSzyJSIIM-70">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="2810.0000000000005" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-53" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#36393d;" value="&lt;div&gt;Внутренние документы:&lt;/div&gt;&lt;div&gt;приказы, распоряжения&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="169.38" x="565.3100000000001" y="2630" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-55" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-58">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Утечка" vertex="1">
+          <mxGeometry height="60" width="120" x="840" y="2635" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-57" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-59">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-58" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF0000;strokeWidth=2;" value="&lt;div style=&quot;text-align: start;&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1020" y="2635" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-59" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="Раскрытие коммерческой тайны, предоставление&lt;br&gt;преимуществ конкурентам&lt;br&gt;&lt;div&gt;&lt;div&gt;(финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1225" y="2635" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-63" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-61" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-68">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1021.25" y="2740.0000000000005" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-61" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Потеря" vertex="1">
+          <mxGeometry height="60" width="120" x="839.38" y="2710" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-65" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-64">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1140" y="2740.0000000000005" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-64" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="Утра возможности вести отчетность и прохождения аудиторских проверок&lt;br&gt;&lt;div&gt;&lt;div&gt;(финансовые риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1223.13" y="2710" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-68" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF0000;strokeWidth=2;" value="&lt;div style=&quot;text-align: start;&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1021.25" y="2710" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-73" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-70" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-70" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#CC0000;" value="Искажение" vertex="1">
+          <mxGeometry height="60" width="120" x="839.38" y="2790" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-75" edge="1" parent="1" source="6lN4OGOImYQHSzyJSIIM-72" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="6lN4OGOImYQHSzyJSIIM-74">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-72" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#FF0000;strokeWidth=2;" value="&lt;div style=&quot;text-align: start;&quot;&gt;Критический&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1021.25" y="2790" as="geometry" />
+        </mxCell>
+        <mxCell id="6lN4OGOImYQHSzyJSIIM-74" parent="1" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4 1 4;align=center;" value="Следственные проверки на факт подлинности документов&lt;br&gt;&lt;div&gt;&lt;div&gt;(финансовые и уголовные риски)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="315" x="1222.5" y="2790" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
